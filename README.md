@@ -1,4 +1,5 @@
-# LifeWheel RPG
+# lifeWheel-productivity 
+
 
 An offline-ready, self-contained **Wheel of Life** RPG habit and quest tracker built with React 18, TypeScript (strict mode), Vite, Zod, and Vitest.
 
